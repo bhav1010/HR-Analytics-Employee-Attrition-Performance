@@ -46,4 +46,4 @@ Based on the data-driven insights derived from the ML models, the following stra
 - **Overtime Management:** Implement strict monitoring on overtime hours. Introduce mandatory rest periods or offer compensatory time-off to prevent employee burnout.
 - **Compensation Review:** Conduct a market salary adjustment specifically targeting roles with below-average Monthly Income that exhibit high turnover.
 - **Commuter Benefits:** For employees with a high 'Distance From Home', consider offering remote/hybrid work flexibility or travel allowances.
-- **Retention Programs for Juniors:** Since younger/newer employees are a flight risk, invest in mentorship programs and clear career progression tracks early in their tenure.
+Retention Programs for Juniors:** Since younger/newer employees are a flight risk, invest in mentorship programs and clear career progression tracks early in their tenure.
